@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <style>
+      .falcon-body { fill: #00ff88; }
+      .falcon-wing { fill: #00cc6a; }
+      .falcon-eye { fill: #ffffff; }
+      .falcon-beak { fill: #ffaa00; }
+    </style>
+  </defs>
+  
+  <!-- Falcon body -->
+  <ellipse cx="16" cy="20" rx="6" ry="8" class="falcon-body"/>
+  
+  <!-- Falcon head -->
+  <circle cx="16" cy="12" r="5" class="falcon-body"/>
+  
+  <!-- Wings -->
+  <ellipse cx="10" cy="18" rx="4" ry="6" class="falcon-wing" transform="rotate(-30 10 18)"/>
+  <ellipse cx="22" cy="18" rx="4" ry="6" class="falcon-wing" transform="rotate(30 22 18)"/>
+  
+  <!-- Beak -->
+  <polygon points="16,8 18,10 16,12" class="falcon-beak"/>
+  
+  <!-- Eye -->
+  <circle cx="17" cy="10" r="1.5" class="falcon-eye"/>
+  <circle cx="17" cy="10" r="0.8" fill="#000000"/>
+  
+  <!-- Tail feathers -->
+  <ellipse cx="16" cy="28" rx="2" ry="3" class="falcon-wing"/>
+</svg>

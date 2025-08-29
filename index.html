@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMD Academic Navigator - English Language & Literature</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="main-title">English Language & Literature</h1>
+            <p class="subtitle">Academic Guide - LMD System</p>
+            <div class="title-underline"></div>
+        </header>
+
+        <!-- Theme Toggle -->
+        <div class="theme-toggle-container">
+            <button class="theme-toggle" id="themeToggle">
+                <span class="theme-icon">🌙</span>
+                <span class="theme-text">Light Mode</span>
+            </button>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+            <div class="nav-container">
+                <button class="nav-btn active" data-section="home">
+                    <span class="nav-icon">🏠</span>
+                    Home
+                </button>
+                <button class="nav-btn" data-section="modules">
+                    <span class="nav-icon">📚</span>
+                    Modules
+                </button>
+                <button class="nav-btn" data-section="library">
+                    <span class="nav-icon">📖</span>
+                    Library
+                </button>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Home Section -->
+            <section id="home" class="content-section active">
+                <div class="welcome-card">
+                    <h2 class="section-title">Your Navigator for Academic Success</h2>
+                    <p class="section-description">
+                        This guide is designed to provide a clear and comprehensive overview of the modules offered within the 
+                        LMD system for English Language & Literature students. Explore each academic year to understand the 
+                        curriculum, learning objectives, and how modules interconnect to build your expertise.
+                    </p>
+                </div>
+
+                <!-- Academic Levels -->
+                <div class="academic-levels">
+                    <div class="level-card" data-level="license">
+                        <h3>License (L1-L3)</h3>
+                        <p>Foundation years covering core English language skills, literature fundamentals, and critical thinking.</p>
+                        <button class="explore-btn" data-target="license">Explore License</button>
+                    </div>
+                    <div class="level-card" data-level="master">
+                        <h3>Master (M1-M2)</h3>
+                        <p>Advanced studies in specialized areas of English literature, linguistics, and research methodologies.</p>
+                        <button class="explore-btn" data-target="master">Explore Master</button>
+                    </div>
+                    <div class="level-card" data-level="doctorate">
+                        <h3>Doctorate (D)</h3>
+                        <p>Independent research and dissertation work in your chosen field of English studies.</p>
+                        <button class="explore-btn" data-target="doctorate">Explore Doctorate</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Modules Section -->
+            <section id="modules" class="content-section">
+                <div class="welcome-card">
+                    <h2 class="section-title">Course Modules</h2>
+                    <p class="section-description">
+                        Comprehensive breakdown of all modules across the LMD system.
+                    </p>
+                </div>
+
+                <!-- Module Navigation -->
+                <div class="module-nav">
+                    <button class="module-nav-btn active" data-year="all">All Years</button>
+                    <button class="module-nav-btn" data-year="l1">L1</button>
+                    <button class="module-nav-btn" data-year="l2">L2</button>
+                    <button class="module-nav-btn" data-year="l3">L3</button>
+                    <button class="module-nav-btn" data-year="m1-lit">M1 Literature</button>
+                    <button class="module-nav-btn" data-year="m2-lit">M2 Literature</button>
+                    <button class="module-nav-btn" data-year="m1-did">M1 Didactics</button>
+                    <button class="module-nav-btn" data-year="m2-did">M2 Didactics</button>
+                </div>
+
+                <!-- License Year 1 -->
+                <div class="year-section" data-year="l1">
+                    <h3 class="year-title">First Year (L1) - Foundation</h3>
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <h4>Introduction to Linguistics</h4>
+                            <p>Fundamental concepts of language structure, phonology, morphology, and syntax. Explores the scientific study of language and its systematic properties.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Introduction to Phonetics</h4>
+                            <p>Study of speech sounds, their production, transmission, and perception. Covers articulatory, acoustic, and auditory phonetics.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Reading and Writing</h4>
+                            <p>Development of fundamental literacy skills, reading comprehension strategies, and academic writing techniques for university-level work.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Listening and Speaking</h4>
+                            <p>Enhancement of oral communication skills, listening comprehension, pronunciation, and spoken interaction in academic contexts.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Grammar and Morphology</h4>
+                            <p>Systematic study of English grammar rules, sentence structure, and word formation processes. Foundation for advanced linguistic analysis.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Study Skills</h4>
+                            <p>Essential academic skills including note-taking, research methods, time management, and effective study strategies for university success.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Study of Text and Literary Devices</h4>
+                            <p>Analysis of textual elements, literary techniques, and rhetorical devices. Introduction to critical reading and textual interpretation.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Introduction to Literature</h4>
+                            <p>Survey of major literary genres, periods, and movements. Foundation for understanding literary analysis and critical thinking.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>ICT/E-Learning</h4>
+                            <p>Digital literacy skills, online research methods, and technology integration in academic work and language learning.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- License Year 2 -->
+                <div class="year-section" data-year="l2">
+                    <h3 class="year-title">Second Year (L2) - Development</h3>
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <h4>Schools of Linguistics</h4>
+                            <p>Exploration of major linguistic theories and schools of thought, from structuralism to generative grammar and beyond.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Phonetics (Advanced)</h4>
+                            <p>Advanced study of phonetic transcription, acoustic analysis, and cross-linguistic sound patterns. Practical phonetic analysis skills.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Academic Writing</h4>
+                            <p>Development of sophisticated academic writing skills, research paper structure, citation methods, and scholarly discourse.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Listening and Speaking (Advanced)</h4>
+                            <p>Advanced oral communication skills, presentation techniques, and academic discourse in English language contexts.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Grammar and Syntax</h4>
+                            <p>Advanced grammatical analysis, syntactic theory, and sentence structure. Deep dive into English syntax and comparative grammar.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Research Skills</h4>
+                            <p>Methodology for academic research, data collection, analysis techniques, and research project design in language and literature studies.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Study of Text (Advanced)</h4>
+                            <p>Advanced textual analysis, discourse analysis, and critical interpretation of various text types and genres.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>American and British Literature</h4>
+                            <p>Comparative study of American and British literary traditions, major authors, and cultural contexts from colonial to contemporary periods.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Introduction to Translation</h4>
+                            <p>Basic principles of translation theory and practice, cultural mediation, and bilingual communication strategies.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>ICT and E-Learning (Advanced)</h4>
+                            <p>Advanced digital tools for research, online collaboration, and technology-enhanced language learning environments.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- License Year 3 -->
+                <div class="year-section" data-year="l3">
+                    <h3 class="year-title">Third Year (L3) - Specialization</h3>
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <h4>ESP (English for Specific Purposes)</h4>
+                            <p>Specialized English for professional contexts, technical communication, and domain-specific language skills.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Introduction to Didactics</h4>
+                            <p>Pedagogical principles, teaching methodologies, and educational theory for English language instruction.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>SCT (Study of Civilization Texts)</h4>
+                            <p>Analysis of cultural and historical texts, exploring civilization through literary and non-literary sources.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>SLT (Study of Literary Texts)</h4>
+                            <p>In-depth analysis of literary works, critical theory application, and advanced literary interpretation techniques.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Sociolinguistics and Psycholinguistics</h4>
+                            <p>Study of language in social contexts and cognitive aspects of language processing, acquisition, and use.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Academic Writing (Principles)</h4>
+                            <p>Advanced principles of academic discourse, argumentation, and scholarly writing across disciplines.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Research Methodology</h4>
+                            <p>Comprehensive research design, quantitative and qualitative methods, and thesis preparation techniques.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Communication</h4>
+                            <p>Advanced communication theory, intercultural communication, and professional communication skills.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Translation (Advanced)</h4>
+                            <p>Advanced translation techniques, specialized translation, and comparative linguistic analysis.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>ICT (Advanced Applications)</h4>
+                            <p>Specialized digital tools, corpus linguistics, and technology integration in language research and teaching.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Master 1 Literature -->
+                <div class="year-section" data-year="m1-lit">
+                    <h3 class="year-title">Master 1 - Literature and Civilization</h3>
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <h4>Advanced Literary Theory</h4>
+                            <p>Contemporary critical approaches, postmodern theory, and advanced literary analysis methodologies.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Comparative Literature</h4>
+                            <p>Cross-cultural literary analysis, world literature perspectives, and transnational literary movements.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Cultural Studies</h4>
+                            <p>Interdisciplinary approach to culture, ideology, and representation in literature and media.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Renaissance Literature</h4>
+                            <p>In-depth study of Renaissance literary works, humanism, and early modern cultural contexts.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Romantic and Victorian Literature</h4>
+                            <p>Comprehensive analysis of Romantic and Victorian literary movements, major authors, and historical contexts.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Modern and Contemporary Literature</h4>
+                            <p>20th and 21st-century literary developments, experimental forms, and contemporary critical issues.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Postcolonial Literature</h4>
+                            <p>Literature from former colonies, decolonization themes, and postcolonial critical theory.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Research Seminar</h4>
+                            <p>Independent research project development, thesis preparation, and academic presentation skills.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Master 2 Literature -->
+                <div class="year-section" data-year="m2-lit">
+                    <h3 class="year-title">Master 2 - Literature and Civilization (Research)</h3>
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <h4>Dissertation Research</h4>
+                            <p>Independent research project culminating in a master's thesis on a specialized literary topic.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Advanced Seminar in Literary Criticism</h4>
+                            <p>Specialized study in contemporary literary criticism and theoretical approaches.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Digital Humanities</h4>
+                            <p>Technology applications in literary research, digital archives, and computational text analysis.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Gender and Literature</h4>
+                            <p>Feminist literary criticism, gender theory, and representation of gender in literary works.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Literature and Philosophy</h4>
+                            <p>Intersection of literary and philosophical thought, existentialism, and philosophical themes in literature.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Professional Development</h4>
+                            <p>Career preparation, academic writing for publication, and professional networking in academia.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Master 1 Didactics -->
+                <div class="year-section" data-year="m1-did">
+                    <h3 class="year-title">Master 1 - Didactics and Language Teaching</h3>
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <h4>Second Language Acquisition</h4>
+                            <p>Theories of language learning, cognitive processes, and factors affecting second language acquisition.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Language Teaching Methodology</h4>
+                            <p>Contemporary approaches to language teaching, communicative methods, and task-based learning.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Curriculum Design and Assessment</h4>
+                            <p>Educational program development, learning objectives, and assessment strategies for language courses.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Applied Linguistics</h4>
+                            <p>Practical applications of linguistic theory to language teaching and learning contexts.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Educational Technology</h4>
+                            <p>Integration of technology in language teaching, e-learning platforms, and digital pedagogical tools.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Classroom Management</h4>
+                            <p>Effective teaching strategies, student engagement techniques, and classroom dynamics management.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Language Testing and Evaluation</h4>
+                            <p>Assessment design, test validity and reliability, and evaluation methods for language proficiency.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Teaching Practicum</h4>
+                            <p>Supervised teaching experience, lesson planning, and practical application of pedagogical principles.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Master 2 Didactics -->
+                <div class="year-section" data-year="m2-did">
+                    <h3 class="year-title">Master 2 - Didactics and Language Teaching (Research)</h3>
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <h4>Research in Language Education</h4>
+                            <p>Advanced research methodologies specific to language teaching and educational research.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Dissertation Project</h4>
+                            <p>Independent research project in language pedagogy, teaching methodology, or educational linguistics.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Advanced Pedagogical Theory</h4>
+                            <p>Contemporary educational theories, constructivism, and innovative approaches to language instruction.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Intercultural Communication</h4>
+                            <p>Cross-cultural competence, cultural awareness in language teaching, and global communication skills.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Special Needs in Language Learning</h4>
+                            <p>Inclusive education, learning disabilities, and adaptive teaching strategies for diverse learners.</p>
+                        </div>
+                        <div class="module-card">
+                            <h4>Professional Teaching Portfolio</h4>
+                            <p>Development of teaching materials, reflective practice, and professional competency documentation.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Library Section -->
+            <section id="library" class="content-section">
+                <div class="welcome-card">
+                    <h2 class="section-title">Academic Library</h2>
+                    <p class="section-description">
+                        Essential resources, references, and materials for your studies.
+                    </p>
+                </div>
+
+                <div class="library-sections">
+                    <div class="library-card">
+                        <h3>📚 Online Courses & Certifications</h3>
+                        <ul>
+                            <li><a href="https://www.coursera.org/courses?query=english%20literature" target="_blank">Coursera - English Literature Courses</a></li>
+                            <li><a href="https://www.coursera.org/specializations/teach-english" target="_blank">Coursera - Teaching English Specialization</a></li>
+                            <li><a href="https://www.tefl.org/" target="_blank">TEFL.org - Teaching English as Foreign Language</a></li>
+                            <li><a href="https://www.tesol.org/" target="_blank">TESOL International Association</a></li>
+                            <li><a href="https://www.futurelearn.com/courses/english-literature" target="_blank">FutureLearn - English Literature Courses</a></li>
+                        </ul>
+                    </div>
+                    <div class="library-card">
+                        <h3>📖 Dictionaries & References</h3>
+                        <ul>
+                            <li><a href="https://www.merriam-webster.com/" target="_blank">Merriam-Webster Dictionary</a></li>
+                            <li><a href="https://www.oxfordlearnersdictionaries.com/" target="_blank">Oxford Learner's Dictionaries</a></li>
+                            <li><a href="https://dictionary.cambridge.org/" target="_blank">Cambridge Dictionary</a></li>
+                            <li><a href="https://www.thesaurus.com/" target="_blank">Thesaurus.com</a></li>
+                            <li><a href="https://www.etymonline.com/" target="_blank">Online Etymology Dictionary</a></li>
+                        </ul>
+                    </div>
+                    <div class="library-card">
+                        <h3>🌐 Free Learning Resources</h3>
+                        <ul>
+                            <li><a href="https://learnenglish.britishcouncil.org/" target="_blank">British Council Learning English</a></li>
+                            <li><a href="https://owl.purdue.edu/owl/purdue_owl.html" target="_blank">Purdue OWL Writing Lab</a></li>
+                            <li><a href="https://www.khanacademy.org/humanities/grammar" target="_blank">Khan Academy - Grammar</a></li>
+                            <li><a href="https://www.edx.org/learn/english" target="_blank">edX - English Courses</a></li>
+                            <li><a href="https://www.gutenberg.org/" target="_blank">Project Gutenberg - Free eBooks</a></li>
+                        </ul>
+                    </div>
+                    <div class="library-card">
+                        <h3>🛠️ Digital Tools</h3>
+                        <ul>
+                            <li><a href="https://quillbot.com/" target="_blank">QuillBot - Paraphrasing & Writing Tool</a></li>
+                            <li><a href="https://www.grammarly.com/" target="_blank">Grammarly - Grammar & Writing Assistant</a></li>
+                            <li><a href="https://hemingwayapp.com/" target="_blank">Hemingway Editor - Writing Clarity Tool</a></li>
+                            <li><a href="https://www.canva.com/" target="_blank">Canva - Design & Presentation Tool</a></li>
+                            <li><a href="https://www.zotero.org/" target="_blank">Zotero - Reference Management</a></li>
+                        </ul>
+                    </div>
+                    <div class="library-card">
+                        <h3>🤖 AI Writing & Research Assistants</h3>
+                        <ul>
+                            <li><a href="https://claude.ai/" target="_blank">Claude AI - Advanced AI Assistant</a></li>
+                            <li><a href="https://chat.openai.com/" target="_blank">ChatGPT - OpenAI's Conversational AI</a></li>
+                            <li><a href="https://www.manus.ai/" target="_blank">Manus AI - Academic Writing Assistant</a></li>
+                            <li><a href="https://www.notion.so/product/ai" target="_blank">Notion AI - Workspace AI Tool</a></li>
+                            <li><a href="https://www.jasper.ai/" target="_blank">Jasper AI - Content Creation Tool</a></li>
+                        </ul>
+                    </div>
+                    <div class="library-card">
+                        <h3>📊 Research & Analysis Tools</h3>
+                        <ul>
+                            <li><a href="https://scholar.google.com/" target="_blank">Google Scholar - Academic Search</a></li>
+                            <li><a href="https://www.jstor.org/" target="_blank">JSTOR - Academic Articles</a></li>
+                            <li><a href="https://www.researchgate.net/" target="_blank">ResearchGate - Academic Network</a></li>
+                            <li><a href="https://www.mendeley.com/" target="_blank">Mendeley - Reference Manager</a></li>
+                            <li><a href="https://www.academia.edu/" target="_blank">Academia.edu - Academic Papers</a></li>
+                        </ul>
+                    </div>
+                    <div class="library-card">
+                        <h3>🦅 Other Works from the Creator</h3>
+                        <ul>
+                            <li><a href="https://falconresources.github.io/learnenglishbetter" target="_blank">Learn English Better - Comprehensive English Learning Platform</a></li>
+                            <li><a href="https://falconproductions.github.io/learningiskey" target="_blank">Learning is Key - Educational Resource Hub</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="developer-credit">Developed by <strong>Sofiane Lamraoui</strong></p>
+            <p class="tools-used">Tools used: <span class="tool-name">Windsurf</span> & <span class="tool-name">Claude AI</span></p>
+        </div>
+    </footer>
+</body>
+</html>
